@@ -1,0 +1,213 @@
+/* === CONFIGURACIÓN GENERAL === */
+body {
+    background-color: #FFF0F5; 
+    /* CAMBIO: Texto general usa Montserrat (moderna y limpia) */
+    font-family: 'Montserrat', sans-serif; 
+    color: #5D405D;   
+    margin: 0;
+    line-height: 1.6; 
+}
+
+/* === ENCABEZADO === */
+header {
+    background-color: #D8BFD8;
+    height: 60px; 
+    padding: 0 20px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: flex-end; 
+    
+    position: relative; 
+    z-index: 100;
+}
+
+/* === LOGO (Grande y Flotante) === */
+.logo {
+    height: 150px; 
+    width: auto;
+    
+    position: absolute; 
+    top: 48px;  
+    left: 10px; 
+    z-index: 101; 
+    mix-blend-mode: multiply; 
+}
+
+/* === MENÚ DE NAVEGACIÓN === */
+nav a {
+    /* CAMBIO: Ahora usamos Great Vibes (estilo del logo) */
+    font-family: 'Great Vibes', cursive;
+    
+    /* AJUSTE: Great Vibes es más fina, así que aumentamos el tamaño */
+    font-size: 1.8rem; 
+    
+    color: #5D405D; 
+    font-weight: 400; 
+    text-decoration: none;
+    margin: 0 15px;
+    transition: color 0.3s ease; 
+}
+
+nav a:hover {
+    color: #D95386; 
+}
+
+/* === TÍTULOS Y TEXTOS === */
+
+/* Títulos principales (h1, h2) y de productos (h3) */
+h1, h2, h3 {
+    /* CAMBIO: Títulos elegantes con Great Vibes */
+    font-family: 'Great Vibes', cursive; 
+    color: #D95386; 
+    text-align: center;
+    font-weight: 400; 
+    letter-spacing: 1px; /* Un poco de aire */
+}
+
+h1 {
+    margin-top: 40px; 
+    font-size: 3.5rem; /* Aumentamos tamaño para que luzca la elegancia */
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 2.8rem; /* Tamaño ajustado para subtítulos */
+    margin-top: 30px;
+}
+
+.subtitulo {
+    text-align: center;
+    /* CAMBIO: Quitamos la cursiva (italic) para que se vea limpio en Montserrat */
+    font-style: normal; 
+    margin-bottom: 30px;
+    padding: 0 20px; 
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 24px;
+    line-height: 1.6; 
+    max-width: 800px; 
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* === SECCIÓN DE PRODUCTOS === */
+.productos {
+    padding: 0 20px;
+}
+
+/* === VITRINA === */
+.vitrina {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    max-width: 1200px; /* Centramos la vitrina en pantallas grandes */
+    margin: 0 auto;
+}
+
+/* === TARJETA DE PRODUCTO === */
+.producto {
+    background-color: #FFFDF5;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    padding: 16px;
+    text-align: center;
+    transition: transform 0.2s ease;
+    max-width: 300px; 
+    margin: 15px auto;
+}
+
+.producto:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+}
+
+.producto img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Nombre del pastel (Kuchen, Pie...) */
+.producto h3 {
+    margin: 15px 0 10px;
+    font-size: 2rem; /* Aumentamos tamaño por ser Great Vibes */
+    line-height: 1.1;
+}
+
+.producto p {
+    margin: 0;
+    font-size: 14px;
+    color: #5D405D; 
+    /* Usa Montserrat heredada del body */
+}
+
+/* === BOTÓN (Ver más) - Actualizado === */
+.boton {
+    
+    display: block;
+    width: fit-content;  /* Esto hace que el botón se encoja al tamaño del texto */
+    text-decoration: none; /* Quita la línea de subrayado del enlace */
+    text-align: center;    /* Asegura el texto al centro */
+    margin: 40px auto 0; 
+
+    background-color: #D95386; 
+    color: white; 
+    
+    padding: 12px 35px; 
+    border: none; 
+    border-radius: 50px; 
+    
+    font-family: 'Montserrat', sans-serif; 
+    font-weight: 700; 
+    font-size: 1.1rem;
+    letter-spacing: 1px; 
+    
+    cursor: pointer;    
+    box-shadow: 0 4px 15px rgba(217, 83, 134, 0.4); 
+    transition: all 0.3s ease;  
+}
+
+/* Efecto al pasar el mouse (opcional, para que se vea interactivo) */
+.boton:hover {
+    transform: translateY(-3px); /* Se levanta un poquito */
+    box-shadow: 0 6px 20px rgba(217, 83, 134, 0.6);
+}
+/* Efecto al pasar el mouse sobre el texto */
+.boton:hover {
+    background-color: #C03568; 
+    transform: translateY(-3px) scale(1.05); 
+    box-shadow: 0 8px 25px rgba(217, 83, 134, 0.6); 
+}
+
+/* === PIE DE PÁGINA (FOOTER) === */
+footer {
+    background-color: #5D405D; 
+    color: #ffffff;           
+    padding: 20px 0;           
+    margin-top: 50px;          
+    text-align: center;
+    font-size: 0.95rem;
+    font-family: 'Montserrat', sans-serif; 
+}
+
+.contenido-footer p {
+    margin: 5px 0;
+    line-height: 1.5;
+}
+
+/* firma personalizada */
+.firma {
+    font-size: 0.9rem; 
+    opacity: 0.9;      
+    margin-top: 10px;  
+}
+
+.firma strong {
+    color: #ffffff;    
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}

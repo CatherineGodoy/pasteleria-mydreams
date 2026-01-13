@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacto - Pastelería My Dreams</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;700&display=swap" 
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="stylesheet" href="assets/css/contacto.css" />
+  </head>
+  <body>
+    <header>
+      <img
+        src="assets/img/logoPasteleria.png"
+        alt="Logo Pastelería My Dreams"
+        class="logo"
+      />
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="index.html#productos">Delicias Caseras</a>
+        <a href="contacto.html" style="color: #d95386">Contacto</a>
+        <a href="#">Login</a>
+      </nav>
+    </header>
+
+    <main class="contenedor-contacto">
+      <h1>¡Contáctanos!</h1>
+      <p class="intro">
+        Tu opinión es nuestro ingrediente secreto. Cuéntanos si necesitas un
+        pedido, tienes alguna duda o quieres dejarnos un comentario.
+      </p>
+
+      <form id="formulario-contacto" class="formulario" novalidate>
+        <div class="campo">
+          <label for="nombre">Nombre Completo:</label>
+          <input type="text" id="nombre" placeholder="Ej: María Pérez" />
+          <span class="error" id="error-nombre"></span>
+        </div>
+
+        <div class="campo">
+          <label for="email">Correo Electrónico:</label>
+          <input type="email" id="email" placeholder="Ej: maria@correo.com" />
+          <span class="error" id="error-email"></span>
+        </div>
+
+        <div class="campo">
+          <label for="telefono">Teléfono:</label>
+
+          <div class="telefono-container">
+            <span class="prefijo">+56</span>
+            <input type="tel" id="telefono" placeholder="9 1234 5678" />
+          </div>
+
+          <span class="error" id="error-telefono"></span>
+        </div>
+
+        <div class="campo">
+          <label for="asunto">Motivo del mensaje:</label>
+          <select id="asunto">
+            <option value="">Selecciona una opción...</option>
+            <option value="pedido">Hacer un pedido</option>
+            <option value="consulta">Consulta general</option>
+            <option value="felicitacion">Felicitaciones</option>
+            <option value="reclamo">Reclamo</option>
+          </select>
+          <span class="error" id="error-asunto"></span>
+        </div>
+
+        <div class="campo">
+          <label for="mensaje">Tu Mensaje:</label>
+          <textarea
+            id="mensaje"
+            rows="5"
+            placeholder="Cuéntanos qué necesitas..."
+          ></textarea>
+          <span class="error" id="error-mensaje"></span>
+        </div>
+
+        <button type="submit" class="boton" style="width: 100%">
+          Enviar Mensaje
+        </button>
+
+        <div id="mensaje-exito" style="display: none">
+          ¡Gracias! Hemos recibido tu mensaje. 🍰
+        </div>
+      </form>
+    </main>
+
+    <footer>
+        <div class="contenido-footer">
+            <p>&copy; 2026 Pastelería My Dreams – Todos los derechos reservados.</p>
+            <p class="firma">
+                Diseñado y desarrollado por <strong>Catherine Godoy</strong>
+            </p>
+        </div>
+    </footer>
+
+    <script src="assets/js/contacto.js"></script>
+  </body>
+</html>

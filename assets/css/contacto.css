@@ -1,0 +1,146 @@
+/* ================================================= */
+/* === ESTILOS ESPECÍFICOS: PÁGINA DE CONTACTO === */
+/* ================================================= */
+
+/* 1. El Contenedor Principal */
+.contenedor-contacto {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* 2. La Tarjeta del Formulario */
+.formulario {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 20px; /* Bordes redondeados de la tarjeta blanca */
+    box-shadow: 0 10px 25px rgba(93, 64, 93, 0.1); 
+    border: 1px solid #F3E5F5; 
+}
+
+/* 3. Los Campos (Etiquetas) */
+.campo {
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+.campo label {
+    display: block;
+    font-family: 'Montserrat', sans-serif; /* Letra moderna */
+    font-weight: 700; 
+    margin-bottom: 8px;
+    color: #5D405D; 
+    font-size: 0.95rem;
+}
+
+/* ======================================================= */
+/* === AQUÍ ESTÁ EL ARREGLO PARA QUE SE VEAN REDONDITOS === */
+/* ======================================================= */
+
+/* Estilo general para Inputs y Textarea */
+.campo input, 
+.campo select, 
+.campo textarea {
+    width: 100%;
+    padding: 15px 20px; /* Más espacio adentro para que se vea "aireado" */
+    
+    /* ESTO HACE LA MAGIA: Borde muy redondo (tipo píldora) */
+    border-radius: 30px; 
+    
+    /* Borde fino y suave (Gris clarito) */
+    border: 1px solid #d1d1d1; 
+    background-color: #FAFAFA; /* Fondo casi blanco */
+
+    font-family: 'Montserrat', sans-serif; 
+    font-size: 1rem;
+    box-sizing: border-box; /* Para que el padding no rompa el ancho */
+    transition: all 0.3s ease;
+}
+
+/* Ajuste para el área de mensaje */
+.campo textarea {
+    border-radius: 20px; 
+    resize: none; /* Se bloauqea que se pueda estirar */
+    height: 150px; 
+    overflow-y: auto; /* 3. Se asegura  que el scroll aparezca solo si es necesario */
+}
+
+/* Efecto al hacer clic (Focus) */
+.campo input:focus, 
+.campo select:focus, 
+.campo textarea:focus {
+    border-color: #D95386; 
+    background-color: #fff; 
+    outline: none; 
+    box-shadow: 0 0 8px rgba(217, 83, 134, 0.2); 
+}
+
+
+/* ============================== */
+/* === TELÉFONO (+56)  === */
+/* ============================== */
+
+.telefono-container {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    
+    border: 1px solid #d1d1d1;
+    border-radius: 30px; 
+    background-color: #FAFAFA;
+    padding: 0 15px; /* Espacio a los lados */
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+/* Cuando se hace clic en el teléfono, se ilumina todo el contenedor */
+.telefono-container:focus-within {
+    border-color: #D95386;
+    background-color: #fff;
+    box-shadow: 0 0 8px rgba(217, 83, 134, 0.2);
+}
+
+/* El +56 ahora es transparente y elegante */
+.prefijo {
+    color: #5D405D;            
+    font-weight: 700;
+    margin-right: 10px; /* Separación con el número */
+    font-family: 'Montserrat', sans-serif;
+    background: transparent; 
+    border: none; /* Sin borde */
+}
+
+/* El input donde se escribe el número */
+.telefono-container input {
+    border: none; 
+    background: transparent; /* Fondo transparente */
+    padding: 15px 0; /* Ajusta altura */
+    width: 100%;
+    outline: none; /* Quita la línea azul al seleccionar */
+    box-shadow: none; /* Quita sombras extra */
+}
+
+
+/* ================================================= */
+/* Mensajes de Error y Éxito */
+/* ================================================= */
+.error {
+    color: #D95386; 
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-top: 8px;
+    margin-left: 10px; /* Un poquito a la derecha para alinear */
+    display: block;
+    font-family: 'Montserrat', sans-serif;
+}
+
+#mensaje-exito {
+    text-align: center;
+    background-color: #D4EDDA; 
+    color: #155724; 
+    padding: 15px;
+    border-radius: 15px;
+    margin-top: 20px;
+    border: 1px solid #C3E6CB;
+    font-family: 'Montserrat', sans-serif;
+}

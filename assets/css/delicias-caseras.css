@@ -1,0 +1,18 @@
+/* === ESTILOS ESPECÍFICOS DEL CATÁLOGO === */
+
+/* Títulos de las categorías (ej: "Tortas", "Kuchen") */
+.categoria-titulo {
+    font-family: 'Great Vibes', cursive; 
+    color: #D95386;
+    font-size: 3rem; 
+    border-bottom: 2px solid #D8BFD8; 
+    padding-bottom: 10px;
+    margin-top: 60px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* Ajuste para que el footer no quede pegado */
+main {
+    margin-bottom: 80px;
+}
